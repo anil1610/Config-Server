@@ -3,3 +3,6 @@ server:
 
 message:
   text: Hello from Config Server (DEV)
+  
+  
+  # test URL: http://localhost:8080/client-service/dev
